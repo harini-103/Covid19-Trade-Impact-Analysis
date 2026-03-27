@@ -1,0 +1,19 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[submodule]
+	active = .
+[remote "upstream"]
+	url = https://github.com/RinkiKumari001/Coffee_Sales_Dashboard.git
+	fetch = +refs/heads/*:refs/remotes/upstream/*
+[branch "master"]
+	remote = origin
+	vscode-merge-base = origin/master
+	merge = refs/heads/master
+[remote "origin"]
+	url = https://github.com/harini-103/Coffee_Sales_Dashboard.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
